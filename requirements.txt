@@ -1,0 +1,7 @@
+-r requirements-retrieval.txt
+PyYAML==6.0.5
+langchain==1.7.0
+langchain-core==1.9.5
+langchain-openrouter==0.3.0
+python-dotenv==1.2.4
+pydantic==2.14.4

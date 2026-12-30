@@ -1,0 +1,144 @@
+{
+  "approved_sources": [
+    {
+      "name": "a16z News and Content",
+      "url": "https://a16z.com/news-content/",
+      "method": "web",
+      "links": "h4 a[href]",
+      "body": ".js-article-content",
+      "posted_header": true
+    },
+    {
+      "name": "Tomasz Tunguz",
+      "url": "https://tomtunguz.com/",
+      "feed_url": "https://tomtunguz.com/index.xml",
+      "method": "rss",
+      "author": "Tomasz Tunguz"
+    },
+    {
+      "name": "Not Boring by Packy McCormick",
+      "url": "https://www.notboring.co/",
+      "method": "rss",
+      "feed_url": "https://www.notboring.co/feed"
+    },
+    {
+      "name": "Stratechery by Ben Thompson",
+      "url": "https://stratechery.com/",
+      "method": "rss",
+      "feed_url": "https://stratechery.com/feed/"
+    },
+    {
+      "name": "Benedict Evans",
+      "url": "https://www.ben-evans.com/newsletter",
+      "method": "restricted",
+      "reason": "Newsletter archive HTTP 401, RSS candidate HTTP 400"
+    },
+    {
+      "name": "Clouded Judgement by Jamin Ball",
+      "url": "https://cloudedjudgement.substack.com/archive",
+      "method": "rss",
+      "feed_url": "https://cloudedjudgement.substack.com/feed"
+    },
+    {
+      "name": "Menlo Ventures",
+      "url": "https://menlovc.com/perspective/",
+      "method": "web",
+      "links": "h3 a[href*=\"/perspective/\"]",
+      "body": ".wp-editor-content",
+      "byline": "a[href*=\"/team/\"]"
+    },
+    {
+      "name": "Lenny's Newsletter",
+      "url": "https://www.lennysnewsletter.com/archive",
+      "method": "rss",
+      "feed_url": "https://www.lennysnewsletter.com/feed"
+    },
+    {
+      "name": "SemiAnalysis",
+      "url": "https://semianalysis.com/",
+      "method": "rss",
+      "feed_url": "https://semianalysis.com/feed/",
+      "excerpts_only": true,
+      "note": "Feed appears stale, newest observed September 2025"
+    },
+    {
+      "name": "Latent Space",
+      "url": "https://latent.space/",
+      "method": "rss",
+      "feed_url": "https://latent.space/feeds/all.xml"
+    },
+    {
+      "name": "Simon Willison on LLMs",
+      "url": "https://simonwillison.net/tags/llms/",
+      "method": "atom",
+      "feed_url": "https://simonwillison.net/tags/llms.atom",
+      "body": ".entryPage"
+    },
+    {
+      "name": "The Pragmatic Engineer",
+      "url": "https://newsletter.pragmaticengineer.com/archive",
+      "method": "rss",
+      "feed_url": "https://newsletter.pragmaticengineer.com/feed"
+    },
+    {
+      "name": "Interconnects AI by Nathan Lambert",
+      "url": "https://www.interconnects.ai/archive",
+      "method": "rss",
+      "feed_url": "https://www.interconnects.ai/feed"
+    },
+    {
+      "name": "Anthropic Engineering",
+      "url": "https://www.anthropic.com/engineering",
+      "method": "web",
+      "links": "h3 a[href^=\"/research/\"]",
+      "body": "article [class$=\"_body\"]"
+    },
+    {
+      "name": "LangChain Blog",
+      "url": "https://www.langchain.com/blog",
+      "method": "rss",
+      "feed_url": "https://www.langchain.com/blog/rss.xml",
+      "body": ".blog-post-content",
+      "byline": ".author-blog-post .blog-author-name-item"
+    },
+    {
+      "name": "AI News by Latent Space",
+      "url": "https://latent.space/news/",
+      "method": "rss",
+      "feed_url": "https://latent.space/feeds/news.xml"
+    },
+    {
+      "name": "TLDR AI",
+      "url": "https://tldr.tech/ai",
+      "method": "web",
+      "links": "a[href^=\"/ai/20\"]",
+      "body": ".newsletter-html",
+      "listing_url": "https://tldr.tech/ai/archives"
+    },
+    {
+      "name": "The Rundown AI",
+      "url": "https://www.therundown.ai/",
+      "method": "web",
+      "links": "a[href^=\"/articles/\"]",
+      "body": ".rendered-post"
+    },
+    {
+      "name": "The Deep View",
+      "url": "https://archive.thedeepview.com/",
+      "method": "restricted",
+      "reason": "Archive and RSS candidate HTTP 403"
+    },
+    {
+      "name": "Ben's Bites",
+      "url": "https://www.bensbites.com/archive",
+      "method": "rss",
+      "feed_url": "https://www.bensbites.com/feed"
+    },
+    {
+      "name": "The Verge — Artificial Intelligence",
+      "url": "https://www.theverge.com/ai-artificial-intelligence",
+      "method": "restricted",
+      "reason": "AI page and RSS candidate HTTP 403"
+    }
+  ]
+}

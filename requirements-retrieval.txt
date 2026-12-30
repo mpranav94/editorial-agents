@@ -1,0 +1,5 @@
+beautifulsoup4==4.15.0
+feedparser==6.0.14
+python-dateutil==4.0.0
+requests==2.34.2
+urllib3==2.8.1
